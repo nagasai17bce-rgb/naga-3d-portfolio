@@ -145,8 +145,8 @@ function animate() {
 
   const x = worksProgress * (worksTrack.scrollWidth - innerWidth + 1)
   worksTrack.style.transform = `translate3d(${-x}px,0,0)`
-  const cardIndex = Math.min(3, Math.floor(worksProgress * 4))
-  worksCount.textContent = `0${cardIndex + 1} / 04`
+  const cardIndex = Math.min(6, Math.floor(worksProgress * 7))
+  worksCount.textContent = `0${cardIndex + 1} / 07`
   works.classList.toggle('active', worksProgress > 0.02)
 
   renderer.render(scene, camera)
